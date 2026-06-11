@@ -1,0 +1,17 @@
+{
+  "FEATURE_PIPELINE": "arduino_style_embedded_features",
+  "SAMPLE_RATE": 16000,
+  "DURATION": 1.0,
+  "N_FEATURE_ROWS": 40,
+  "TIME_FRAMES": 32,
+  "FRAME_LENGTH": 512,
+  "CLASSES": [
+    "background",
+    "footstep",
+    "vehicle"
+  ],
+  "INPUT_SCALE": 0.04891812801361084,
+  "INPUT_ZERO_POINT": -8,
+  "OUTPUT_SCALE": 0.00390625,
+  "OUTPUT_ZERO_POINT": -128
+}
